@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910 445" width="910" height="445">
+<rect width="910" height="445" fill="#fff"/>
+<g font-family="sans-serif" fill="#16334a">
+<text x="32" y="39" font-size="23" font-weight="bold">How often do abstracts or titles name these methods?</text>
+<text x="32" y="70" font-size="15">Matching records per million MED records in Europe PMC</text>
+<text x="72" y="120" font-size="18" fill="#00796b" font-weight="bold">Spatial transcriptomics</text>
+<path d="M72 355.0h344" stroke="#cedce5"/>
+<text x="65" y="360.0" font-size="13" text-anchor="end">0</text>
+<path d="M72 255.0h344" stroke="#cedce5"/>
+<text x="65" y="260.0" font-size="13" text-anchor="end">750</text>
+<path d="M72 155.0h344" stroke="#cedce5"/>
+<text x="65" y="160.0" font-size="13" text-anchor="end">1500</text>
+<rect x="78" y="353.75021587180396" height="1.2497841281960387" width="31" fill="#00796b"/>
+<text x="93" y="378" text-anchor="middle" font-size="12">2018</text>
+<text x="93" y="347.75021587180396" text-anchor="middle" font-size="12">9</text>
+<rect x="121" y="353.59181971826104" height="1.4081802817389617" width="31" fill="#00796b"/>
+<text x="136" y="378" text-anchor="middle" font-size="12">2019</text>
+<text x="136" y="347.59181971826104" text-anchor="middle" font-size="12">11</text>
+<rect x="164" y="349.7780703640777" height="5.221929635922319" width="31" fill="#00796b"/>
+<text x="179" y="378" text-anchor="middle" font-size="12">2020</text>
+<text x="179" y="343.7780703640777" text-anchor="middle" font-size="12">39</text>
+<rect x="207" y="345.93832375232046" height="9.061676247679548" width="31" fill="#00796b"/>
+<text x="222" y="378" text-anchor="middle" font-size="12">2021</text>
+<text x="222" y="339.93832375232046" text-anchor="middle" font-size="12">68</text>
+<rect x="250" y="331.7477746563427" height="23.25222534365732" width="31" fill="#00796b"/>
+<text x="265" y="378" text-anchor="middle" font-size="12">2022</text>
+<text x="265" y="325.7477746563427" text-anchor="middle" font-size="12">174</text>
+<rect x="293" y="310.58092516743386" height="44.419074832566125" width="31" fill="#00796b"/>
+<text x="308" y="378" text-anchor="middle" font-size="12">2023</text>
+<text x="308" y="304.58092516743386" text-anchor="middle" font-size="12">333</text>
+<rect x="336" y="280.36013086683676" height="74.63986913316324" width="31" fill="#00796b"/>
+<text x="351" y="378" text-anchor="middle" font-size="12">2024</text>
+<text x="351" y="274.36013086683676" text-anchor="middle" font-size="12">560</text>
+<rect x="379" y="216.92348718574584" height="138.07651281425416" width="31" fill="#00796b"/>
+<text x="394" y="378" text-anchor="middle" font-size="12">2025</text>
+<text x="394" y="210.92348718574584" text-anchor="middle" font-size="12">1036</text>
+<text x="512" y="120" font-size="18" fill="#345b86" font-weight="bold">Single-cell RNA sequencing</text>
+<path d="M512 355.0h344" stroke="#cedce5"/>
+<text x="505" y="360.0" font-size="13" text-anchor="end">0</text>
+<path d="M512 255.0h344" stroke="#cedce5"/>
+<text x="505" y="260.0" font-size="13" text-anchor="end">2000</text>
+<path d="M512 155.0h344" stroke="#cedce5"/>
+<text x="505" y="160.0" font-size="13" text-anchor="end">4000</text>
+<rect x="518" y="339.32089002808607" height="15.679109971913942" width="31" fill="#345b86"/>
+<text x="533" y="378" text-anchor="middle" font-size="12">2018</text>
+<text x="533" y="333.32089002808607" text-anchor="middle" font-size="12">314</text>
+<rect x="561" y="329.77461668384916" height="25.225383316150825" width="31" fill="#345b86"/>
+<text x="576" y="378" text-anchor="middle" font-size="12">2019</text>
+<text x="576" y="323.77461668384916" text-anchor="middle" font-size="12">505</text>
+<rect x="604" y="313.02280654032444" height="41.977193459675554" width="31" fill="#345b86"/>
+<text x="619" y="378" text-anchor="middle" font-size="12">2020</text>
+<text x="619" y="307.02280654032444" text-anchor="middle" font-size="12">840</text>
+<rect x="647" y="293.03223990531404" height="61.967760094685964" width="31" fill="#345b86"/>
+<text x="662" y="378" text-anchor="middle" font-size="12">2021</text>
+<text x="662" y="287.03223990531404" text-anchor="middle" font-size="12">1239</text>
+<rect x="690" y="270.9749129626929" height="84.02508703730713" width="31" fill="#345b86"/>
+<text x="705" y="378" text-anchor="middle" font-size="12">2022</text>
+<text x="705" y="264.9749129626929" text-anchor="middle" font-size="12">1681</text>
+<rect x="733" y="250.8844480941079" height="104.11555190589209" width="31" fill="#345b86"/>
+<text x="748" y="378" text-anchor="middle" font-size="12">2023</text>
+<text x="748" y="244.8844480941079" text-anchor="middle" font-size="12">2082</text>
+<rect x="776" y="219.27637036979246" height="135.72362963020754" width="31" fill="#345b86"/>
+<text x="791" y="378" text-anchor="middle" font-size="12">2024</text>
+<text x="791" y="213.27637036979246" text-anchor="middle" font-size="12">2714</text>
+<rect x="819" y="167.62753980318712" height="187.37246019681288" width="31" fill="#345b86"/>
+<text x="834" y="378" text-anchor="middle" font-size="12">2025</text>
+<text x="834" y="161.62753980318712" text-anchor="middle" font-size="12">3747</text>
+<text x="32" y="420" font-size="13">The panels use different scales. A record can match both phrases.</text></g></svg>
